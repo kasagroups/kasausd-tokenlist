@@ -1,39 +1,30 @@
 {
-  "name": "KASA-USD",
-  "type": "BEP20",
-  "symbol": "USDT.ks",
-  "decimals": 12,
-  "website": "https://kasagroups.com",
-  "description": "KASA-USD (USDT.ks) is a zero-tax BEP-20 institutional settlement token issued by KASA Groups in Dubai, UAE, backed by 100,000+ holders and 100% burn-locked PancakeSwap V2 liquidity pools.",
-  "explorer": "https://bscscan.com0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
-  "status": "active",
-  "id": "0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
-  "links": [
-    {
-      "name": "whitepaper",
-      "url": "https://kasagroups.com/assets/KASAWHITEPAPER.pdf"
-    },
-    {
-      "name": "x",
-      "url": "https://x.com"
-    },
-    {
-      "name": "facebook",
-      "url": "https://facebook.com"
-    },
-    {
-      "name": "instagram",
-      "url": "https://instagram.com"
-    },
-    {
-      "name": "linkedin",
-      "url": "https://linkedin.com"
-    }
-  ],
-  "tags": [
-    "stablecoin",
-    "defi",
-    "payments"
-  ],
-  "logo": "https://kasagroups.com/assets/token-kasa-usd-256.png"
+    "name": "KASA-USD",
+    "type": "BEP20",
+    "symbol": "USDT.ks",
+    "decimals": 12,
+    "website": "https://kasagroups.com",
+    "description": "KASA-USD (USDT.ks) is a zero-tax BEP-20 institutional settlement token issued by KASA Groups in Dubai, UAE, backed by 100,000+ holders and 100% burn-locked PancakeSwap V2 liquidity pools.",
+    "explorer": "https://bscscan.com",
+    "status": "active",
+    "id": "0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
+    "links": [
+        {
+            "name": "whitepaper",
+            "url": "https://kasagroups.com/assets/KASAWHITEPAPER.pdf"
+        },
+        {
+            "name": "twitter",
+            "url": "https://x.com"
+        },
+        {
+            "name": "facebook",
+            "url": "https://facebook.com"
+        }
+    ],
+    "tags": [
+        "stablecoin",
+        "defi"
+    ],
+    "logo": "https://kasagroups.com/assets/token-kasa-usd-256.png"
 }
