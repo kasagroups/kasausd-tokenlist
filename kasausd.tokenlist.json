@@ -1,18 +1,9 @@
 {
   "name": "KASA Groups Official Token List",
   "timestamp": "2026-12-18T00:00:00+00:00",
-  "version": {
-    "major": 1,
-    "minor": 0,
-    "patch": 1
-  },
-  "logoURI": "https://githubusercontent.com",
-  "keywords": [
-    "kasa",
-    "stablecoin",
-    "bep20",
-    "bnb"
-  ],
+  "version": { "major": 1, "minor": 0, "patch": 3 },
+  "logoURI": "https://githubusercontent.com/logo-256.png",
+  "keywords": ["kasa", "stablecoin", "bep20", "bnb", "defi"],
   "tokens": [
     {
       "name": "KASA-USD",
@@ -20,7 +11,7 @@
       "address": "0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
       "chainId": 56,
       "decimals": 12,
-      "logoURI": "https://githubusercontent.com"
+      "logoURI": "https://githubusercontent.com/logo-256.png"
     }
   ]
 }
