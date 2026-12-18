@@ -1,0 +1,54 @@
+{
+  "project": "KASA Groups",
+  "tokenName": "KASA-USD",
+  "ticker": "USDT.ks",
+  "network": "BNB Smart Chain (BEP-20)",
+  "chainId": 56,
+  "contractAddress": "0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
+  "decimals": 12,
+  "taxBps": 0,
+  "totalSupply": "10012460239.501727334112",
+  "circulatingSupply": "5000000000",
+  "apis": {
+    "totalSupplyUrl": "https://kasagroups.com/total-supply.txt",
+    "circulatingSupplyUrl": "https://kasagroups.com/circulating-supply.txt",
+    "tokenListUrl": "https://kasagroups.com/kasausd.tokenlist.json",
+    "trustWalletInfoUrl": "https://kasagroups.com/trustwallet-info.json"
+  },
+  "assets": {
+    "logo256Png": "https://kasagroups.com/assets/token-kasa-usd-256.png",
+    "logo512Png": "https://kasagroups.com/assets/logo-512.png",
+    "whitepaperPdf": "https://kasagroups.com/assets/KASAWHITEPAPER.pdf"
+  },
+  "liquidityPools": [
+    {
+      "dex": "PancakeSwap V2",
+      "pair": "USDT.ks/USDT",
+      "address": "0xFEf775797d6826060DCf3A8C5B24F088d2d57016",
+      "lpBurned": "100%"
+    },
+    {
+      "dex": "PancakeSwap V2",
+      "pair": "USDT.ks/WBNB",
+      "address": "0xEb103E8fa5c64DB21e6700da41d30a5B539637B6",
+      "lpBurned": "100%"
+    }
+  ],
+  "officialLinks": {
+    "website": "https://kasagroups.com",
+    "explorer": "https://bscscan.com0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
+    "x": "https://x.com",
+    "facebook": "https://facebook.com",
+    "threads": "https://threads.com",
+    "instagram": "https://instagram.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "githubRepositories": {
+    "organization": "https://github.com/kasagroups",
+    "tokenListRepo": "https://github.com/kasagroups/kasausd-tokenlist",
+    "trustWalletForkRepo": "https://github.com/kasagroups/assets",
+    "rawTokenListJson": "https://githubusercontent.com",
+    "rawExchangeKitJson": "https://githubusercontent.com",
+    "rawLogo256Png": "https://githubusercontent.com"
+  }
+}
