@@ -20,4 +20,4 @@ Official decentralized token list, verified 256×256 logo, and institutional lis
 - **Total Supply API:** `https://kasagroups.com`
 - **Circulating Supply API:** `https://kasagroups.com`
 - **Official Website:** https://kasagroups.com
-- **BscScan Explorer:** https://bscscan.com0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA
+- **BscScan Explorer:** https://bscscan.com
